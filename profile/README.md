@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/orgs/ai-engineering-curriculum/discussions)
-[![Repositories: 22](https://img.shields.io/badge/repositories-22-blue.svg)](https://github.com/orgs/ai-engineering-curriculum/repositories)
+[![Repositories: 24](https://img.shields.io/badge/repositories-24-blue.svg)](https://github.com/orgs/ai-engineering-curriculum/repositories)
 
 🌐 **Website:** [ai-engineering-curriculum.github.io](https://ai-engineering-curriculum.github.io/) · part of the [AI Career Curriculum](https://ai-curriculum-project.github.io/) · 📊 [Completeness matrix](https://github.com/ai-engineering-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md)
 
@@ -20,8 +20,8 @@ This org covers **AI engineering** — *building with* the models: LLM applicati
 
 **At a glance:**
 
-- 🏢 **22 curriculum repositories** (11 learning + 11 solutions)
-- 📚 **11 role tracks**
+- 🏢 **24 curriculum repositories** (12 learning + 12 solutions)
+- 📚 **12 role tracks**
 - 🤖 **Agentic track** of four rungs: Agentic AI Developer → Engineer → Senior → Systems Architect
 
 ## 🔗 Curriculum Family
@@ -52,6 +52,7 @@ One of 6 sibling orgs in the **AI Career Curriculum ecosystem**, organized by wh
 | **AI Evaluation Engineer** | Trace instrumentation, trajectory & tool evals, LLM-as-judge, RAG evals, eval-gated CI/CD, online evals | [📘 Learning](https://github.com/ai-engineering-curriculum/ai-eval-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/ai-eval-engineer-solutions) |
 | **Agentic AI Engineer** | Agent loop, frameworks, RAG & memory, multi-agent, evals, guardrails, production, harness engineering | [📘 Learning](https://github.com/ai-engineering-curriculum/agentic-ai-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/agentic-ai-engineer-solutions) |
 | **Applied AI Engineer** | AI feature design, production prompting, RAG in product, orchestration, product agents, guardrails | [📘 Learning](https://github.com/ai-engineering-curriculum/applied-ai-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/applied-ai-engineer-solutions) |
+| **Context Engineer** | Context Envelope Design & Token Budgets, Agent Memory Systems, Tool Surface & Delegation Design, Context Governance & Data Contracts, Context Evaluati | [📘 Learning](https://github.com/ai-engineering-curriculum/context-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/context-engineer-solutions) |
 | **RAG & Retrieval Engineer** | Ingestion & chunking, embeddings, vector DBs & ANN tuning, learning-to-rank, hybrid retrieval, reranking | [📘 Learning](https://github.com/ai-engineering-curriculum/rag-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/rag-engineer-solutions) |
 | **Forward Deployed AI Engineer** | Customer discovery, integrating into enterprise stacks, evals on customer data, demo→production, field feedback loops | [📘 Learning](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-solutions) |
 | **Voice & Multimodal Agent Engineer** | STT/TTS & speech-to-speech, latency & turn-taking, telephony/WebRTC, vision inputs, voice & multimodal evals | [📘 Learning](https://github.com/ai-engineering-curriculum/voice-agent-engineer-learning) · [✅ Solutions](https://github.com/ai-engineering-curriculum/voice-agent-engineer-solutions) |
