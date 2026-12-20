@@ -1,8 +1,8 @@
 # Completeness Matrix: AI Engineering Curriculum
 
-_Generated 2026-12-13 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
-**Overall: 88%** across 12 role tracks · 131/131 modules complete · 453/598 exercises solved
+**Overall: 95%** across 12 role tracks · 131/131 modules complete · 539/598 exercises solved
 
 | Role | Level | Modules | Learning | Solutions | Overall | Status |
 |---|---|---|---|---|---|---|
@@ -12,13 +12,13 @@ _Generated 2026-12-13 by `aicg org completeness`._
 | [Applied AI Engineer](https://github.com/ai-engineering-curriculum/applied-ai-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 100% | `██████████` 100% | Complete |
 | [Context Engineer](https://github.com/ai-engineering-curriculum/context-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 12/12 | 100% | 100% | `██████████` 100% | Complete |
 | [RAG & Retrieval Engineer](https://github.com/ai-engineering-curriculum/rag-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 13/13 | 100% | 100% | `██████████` 100% | Complete |
-| [Forward Deployed AI Engineer](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 12/12 | 100% | 75% | `█████████░` 87% | In progress |
-| [Voice & Multimodal Agent Engineer](https://github.com/ai-engineering-curriculum/voice-agent-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 12/12 | 100% | 72% | `█████████░` 86% | In progress |
-| [Agent Platform Engineer](https://github.com/ai-engineering-curriculum/agent-platform-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 13/13 | 100% | 0% | `█████░░░░░` 50% | In progress |
+| [Forward Deployed AI Engineer](https://github.com/ai-engineering-curriculum/forward-deployed-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 12/12 | 100% | 100% | `██████████` 100% | Complete |
+| [Voice & Multimodal Agent Engineer](https://github.com/ai-engineering-curriculum/voice-agent-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 12/12 | 100% | 100% | `██████████` 100% | Complete |
+| [Agent Platform Engineer](https://github.com/ai-engineering-curriculum/agent-platform-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 13/13 | 100% | 100% | `██████████` 100% | Complete |
 | [Senior Agentic AI Engineer](https://github.com/ai-engineering-curriculum/senior-agentic-ai-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 5/5 | 100% | 100% | `██████████` 100% | Complete |
 | [AI Engineering Manager](https://github.com/ai-engineering-curriculum/ai-engineering-manager-learning/blob/main/COMPLETENESS_MATRIX.md) | L45 | 12/12 | 100% | 0% | `█████░░░░░` 50% | In progress |
 | [Agentic Systems Architect](https://github.com/ai-engineering-curriculum/agentic-systems-architect-learning/blob/main/COMPLETENESS_MATRIX.md) | L48 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
-| **Total** | | **131/131** | | | **88%** | |
+| **Total** | | **131/131** | | | **95%** | |
 
 ## How this is calculated
 
